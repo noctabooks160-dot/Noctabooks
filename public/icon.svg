@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0B090A"/>
+  <circle cx="256" cy="256" r="204" fill="#5C1624" opacity="0.55"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#D4AF37" stroke-width="4" opacity="0.6"/>
+  <!-- Crescent Moon -->
+  <path d="M292 128c-66 10-116 68-116 136 0 76 62 138 138 138 36 0 68-14 92-36-22 10-46 14-72 10-66-10-112-72-102-138 8-52 48-94 98-104-12-4-25-6-38-6z" fill="#D4AF37"/>
+  <!-- Open Editorial Book -->
+  <path d="M168 320c28-14 60-14 88 2 28-16 60-16 88-2v44c-28-14-60-14-88 2-28-16-60-16-88-2v-44z" fill="#0B090A" stroke="#D4AF37" stroke-width="7" stroke-linejoin="round"/>
+  <line x1="256" y1="322" x2="256" y2="366" stroke="#D4AF37" stroke-width="5"/>
+</svg>

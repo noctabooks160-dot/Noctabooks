@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-serif: 'Lora', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0B090A;
+    color: #F5EFE6;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Realistic Paper Textures for Reader */
+.paper-texture-dark {
+  background-color: #0B090A;
+  background-image:
+    radial-gradient(ellipse at top, rgba(92, 22, 36, 0.14), transparent 70%),
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.012) 0px, rgba(255,255,255,0.012) 1px, transparent 1px, transparent 3px);
+}
+
+.paper-texture-parchment {
+  background-color: #F4ECD8;
+  color: #231B16;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(168, 134, 82, 0.08), transparent 60%),
+    radial-gradient(circle at 80% 80%, rgba(140, 100, 60, 0.08), transparent 60%),
+    repeating-linear-gradient(0deg, rgba(120, 90, 50, 0.025) 0px, rgba(120, 90, 50, 0.025) 1px, transparent 1px, transparent 4px);
+}
+
+.paper-texture-ivory {
+  background-color: #FAF6EE;
+  color: #1A1614;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.05), transparent 70%);
+}
+
+.paper-texture-burgundy {
+  background-color: #19090D;
+  color: #F5EFE6;
+  background-image:
+    radial-gradient(ellipse at top, rgba(92, 22, 36, 0.45), transparent 75%);
+}
+
+/* Custom slim scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B090A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3B161E;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}

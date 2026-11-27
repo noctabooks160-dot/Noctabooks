@@ -1,0 +1,11 @@
+{
+  "name": " Noctabooks",
+  "description": "Plataforma literaria oscura y minimalista para leer sin conexión, escribir novelas, diseñar personajes con retratos realistas y conectar con autoras.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
